@@ -13,7 +13,7 @@ class ShopSerializer(serializers.ModelSerializer):
 
 class CategorySerializer(serializers.ModelSerializer):
     class Meta:
-        model = Category
+        model=Category
         fields = ("id", "title")
 
 
